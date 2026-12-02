@@ -235,9 +235,23 @@ Processed environmental datasets may be made available through the CELT Lab Data
 
 ## 10. Citation
 
-Users should cite the original Daymet data product when using Daymet climate estimates in scientific research.
+If you use the Daymet Exposure Toolkit in your research, please cite both the toolkit and the original Daymet dataset.
 
-A recommended citation for the CELT Lab extraction tools will be provided following the first formal repository release.
+Daymet Exposure Toolkit
+
+O'Sharkey, K. (2026). Daymet Exposure Toolkit. Center for Environmental Linkage and Translation (CELT Lab), University of California, Los Angeles (UCLA).
+
+https://github.com/CELT-Lab/DayMet
+
+A permanent DOI will be provided following the archival release of the toolkit.
+
+Original Daymet Dataset
+
+Daymet: Daily Surface Weather Data on a 1-km Grid for North America, Version 4 R1. ORNL DAAC.
+
+https://doi.org/10.3334/ORNLDAAC/2129
+
+Users should also acknowledge the original Daymet data providers in accordance with the dataset's citation and acknowledgment guidelines.
 
 ## 11. About CELT Lab
 
