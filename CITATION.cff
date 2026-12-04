@@ -9,7 +9,7 @@ authors:
 repository-code: "https://github.com/CELT-Lab/DayMet"
 url: "https://github.com/CELT-Lab/DayMet"
 abstract: >-
-  An R-based toolkit developed by the Center for Environmental
+  An R-based toolkit developed by the Center for Exposure
   Linkage and Translation (CELT Lab) for downloading, extracting,
   and processing Daymet meteorological data for environmental
   exposure assessment and epidemiological research.
