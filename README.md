@@ -1,12 +1,12 @@
 # Daymet Climate Data Tools
 
-**CELT Lab | Center for Environmental Linkage and Translation**
+**CELT Lab | Center for Exposure Linkage and Translation**
 
 ## 1. Overview
 
 This repository provides open-source R scripts for downloading, processing, and extracting Daymet daily climate data for environmental, epidemiological, and population health research.
 
-Developed by the Center for Environmental Linkage and Translation (CELT Lab), these tools aim to improve the accessibility and usability of environmental data by providing standardized, reproducible workflows that require minimal experience with climate data processing, geographic information systems (GIS), or NetCDF files.
+Developed by the Center for Exposure Linkage and Translation (CELT Lab), these tools aim to improve the accessibility and usability of environmental data by providing standardized, reproducible workflows that require minimal experience with climate data processing, geographic information systems (GIS), or NetCDF files.
 
 The scripts allow users to:
 
@@ -239,7 +239,7 @@ If you use the Daymet Exposure Toolkit in your research, please cite both the to
 
 Daymet Exposure Toolkit
 
-O'Sharkey, K. (2026). Daymet Exposure Toolkit. Center for Environmental Linkage and Translation (CELT Lab), University of California, Los Angeles (UCLA).
+O'Sharkey, K. (2026). Daymet Exposure Toolkit. Center for Exposure Linkage and Translation (CELT Lab), University of California, Los Angeles (UCLA).
 
 https://github.com/CELT-Lab/DayMet
 
@@ -255,7 +255,7 @@ Users should also acknowledge the original Daymet data providers in accordance w
 
 ## 11. About CELT Lab
 
-The Center for Environmental Linkage and Translation (CELT Lab) develops accessible environmental data resources, reproducible computational tools, and innovative exposure assessment methods to advance environmental epidemiology and population health research.
+The Center for Exposure Linkage and Translation (CELT Lab) develops accessible environmental data resources, reproducible computational tools, and innovative exposure assessment methods to advance environmental epidemiology and population health research.
 
 Our aim is to reduce technical barriers to environmental data access and facilitate the integration of environmental exposures with health research.
 
